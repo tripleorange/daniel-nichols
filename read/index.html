@@ -37,6 +37,7 @@ ul.books { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.5rem; 
 .kind { font-family: var(--display); font-size: .85rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 0 0 .75rem; }
 .book p { margin: 0 0 .75rem; font-size: 1.02rem; }
 .meta { font-family: var(--display); font-size: .92rem; color: var(--muted); margin: 0 0 1rem; }
+.nocover { aspect-ratio: 5 / 8; border-radius: 4px; background: var(--accent); color: var(--paper); display: flex; align-items: center; justify-content: center; text-align: center; padding: .6rem; font-family: var(--body); font-weight: 600; font-size: .95rem; line-height: 1.2; box-shadow: 0 2px 10px rgba(0,0,0,.18); text-decoration: none; }
 .btn { display: inline-block; font-family: var(--display); font-weight: 700; font-size: 1rem; background: var(--accent); color: var(--paper); border: 0; border-radius: 6px; padding: .55rem 1.1rem; text-decoration: none; }
 .btn:hover, .btn:focus-visible { filter: brightness(1.08); outline: 2px solid var(--accent); outline-offset: 2px; }
 .how { margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid var(--rule); font-family: var(--display); color: var(--muted); font-size: .98rem; }
@@ -45,7 +46,7 @@ ul.books { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.5rem; 
 .how a { color: var(--accent); }
 @media (max-width: 520px) {
   .book { grid-template-columns: 1fr; }
-  .book img { max-width: 150px; }
+  .book img, .nocover { max-width: 150px; }
 }
 </style>
 </head>
@@ -54,7 +55,7 @@ ul.books { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.5rem; 
 <header>
   <p class="eyebrow">Daniel Nichols</p>
   <h1>Books open for beta readers</h1>
-  <p class="lede">These are unpublished manuscripts shared in confidence for comment. Each opens with the password you were given, and <b>the same password opens both</b>, so if you finish one and would like to take on the other, it is here.</p>
+  <p class="lede">These are unpublished manuscripts shared in confidence for comment. Each opens with the password you were given, and <b>the same password opens every book here</b>, so if you finish one and would like to take on another, it is here.</p>
 </header>
 
 <ul class="books">
@@ -76,6 +77,16 @@ ul.books { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.5rem; 
       <p>Twelve-year-old Charlie Cole does not want to spend two weeks at Camp Potuk. Then she finds out that Penny January is going as well. A compass disappears from a locked footlocker, the rival cabin says Heron has sticky fingers, and the trail leads to a creature the campfire stories have only partly right. Charlie promises to keep him safe. He takes the promise to mean something she never intended.</p>
       <p class="meta">27 short chapters, about 48,000 words. Fine to read aloud with a kid; their reactions are welcome comments too.</p>
       <a class="btn" href="the-secret-of-camp-potuk/">Open the book</a>
+    </div>
+  </li>
+  <li class="book">
+    <a class="nocover" href="charlie-and-the-absent-prince/" aria-hidden="true" tabindex="-1">Charlie and the Absent Prince</a>
+    <div>
+      <h2>Charlie and the Absent Prince</h2>
+      <p class="kind">A middle-grade fantasy · The Chronicles of Eridul, Book 2</p>
+      <p>In the last week of school, twelve-year-old Charlie Cole loses her temper at the girl who threw a tuna sandwich at her head, and turns her into a talking puppy. Then a forgetful old wizard tells her that Eridul, the world she once stumbled into, is dying because its Prince is missing. Across town her sister Cassie has lost her art-school scholarship and found her own designs painted on walls all over the city, and a charming candidate for mayor has promised to put everything right.</p>
+      <p class="meta">The whole book: 31 chapters and an epilogue, about 100,000 words. For ages 10 to 14.</p>
+      <a class="btn" href="charlie-and-the-absent-prince/">Open the book</a>
     </div>
   </li>
 </ul>
